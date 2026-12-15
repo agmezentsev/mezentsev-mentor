@@ -1,0 +1,104 @@
+/* ============================================================
+   responsive.css — media queries
+   desktop ≥1024 · tablet 768–1023 · mobile <768
+   ============================================================ */
+
+/* ---------- TABLET (≤1023px) ---------- */
+@media (max-width:1023px){
+  .site-nav{display:none}
+
+  .hero{min-height:auto;padding-top:7rem}
+  .hero-inner{grid-template-columns:1fr;gap:2.5rem}
+  .hero-figure{order:-1;max-width:420px}
+  .hero-photo-wrap{aspect-ratio:1/1}
+  .manifest-typing{min-height:calc(var(--t-hero) * 4.4)}
+  .hero-scroll-hint{display:none}
+
+  .fact{grid-template-columns:1fr;gap:.8rem}
+
+  .when-swiper .swiper-slide{width:72%}
+
+  .venn-circle text,.venn-core text{font-size:20px}
+
+  .how-path{width:min(240px,50%);opacity:.6}
+  .horizons{gap:3rem}
+  .horizon:nth-child(2){justify-self:start;text-align:left}
+
+  .story-grid{grid-template-columns:1fr;gap:2.5rem}
+  .story-figure{position:static;max-width:420px}
+
+  .footer-top{grid-template-columns:1fr;gap:2.5rem}
+
+  /* cursor-follower выключен на тач-устройствах */
+  .cursor-follower{display:none}
+}
+
+/* ---------- MOBILE (≤767px) ---------- */
+@media (max-width:767px){
+  :root{--sec-y:clamp(3.6rem,12vw,5.5rem)}
+
+  .site-header{gap:.7rem}
+  .site-header .btn{padding:.6rem .8rem;font-size:.6rem}
+
+  .manifest-typing{font-size:clamp(1.9rem,9.2vw,3rem);min-height:11.5rem}
+  .typed-accent{font-size:1.1em}
+  .hero-sub p{font-size:.98rem}
+  .hero-sub .btn{width:100%}
+
+  /* Секция «Когда»: coverflow → обычный слайдер во всю ширину, без вкладок */
+  .when-tabs{display:none}
+  .when-swiper{margin-top:1.6rem}
+  .when-swiper .swiper-slide{width:100%}
+  .when-card{padding:1.5rem}
+  .when-panel-num{font-size:2.6rem}
+
+  /* Диаграмма Венна → вертикальный список */
+  .venn-wrap{display:none}
+  .venn-list{display:block}
+
+  /* Три горизонта — линия скрыта, стек */
+  .how-path{display:none}
+  .horizons{gap:1.8rem}
+  .horizon{max-width:none;padding-left:1rem;border-left:1px solid var(--line)}
+
+  /* БЫЛО/СТАЛО — стек */
+  .ba-head{display:none}
+  .ba-row{grid-template-columns:1fr;gap:.35rem;padding:1.1rem 0}
+  .ba-before{font-size:.95rem}
+  .ba-before::before{content:'БЫЛО · ';font-family:var(--display);font-size:.58rem;letter-spacing:.2em;color:var(--cream)}
+  .ba-after{text-align:left;font-size:1.02rem}
+  .ba-after::before{content:'СТАЛО · ';font-family:var(--display);font-size:.58rem;letter-spacing:.2em;color:var(--yellow)}
+
+  /* Отзывы — обычный слайдер без coverflow */
+  .voices-swiper .swiper-slide{width:100%}
+  .voice-card{padding:1.4rem}
+
+  .logos{gap:1.6rem 2.2rem}
+  .logos img{height:24px;filter:grayscale(0) brightness(1);opacity:.85}
+
+  .footer-cols{grid-template-columns:1fr;gap:1.6rem}
+  .footer-endline{width:80px}
+
+  .modal{padding:0;align-items:flex-end}
+  .modal-panel{width:100%;max-height:94svh;border-left:0;border-right:0;border-bottom:0}
+
+  .doc-frame{height:62svh}
+}
+
+/* ---------- очень узкие экраны ---------- */
+@media (max-width:400px){
+  .manifest-typing{font-size:2rem;min-height:9.5rem}
+  .fin-line{font-size:1.7rem}
+}
+
+/* ---------- крупный desktop ---------- */
+@media (min-width:1600px){
+  :root{--max:1560px}
+}
+
+/* ---------- печать ---------- */
+@media print{
+  .site-header,.cursor-follower,.modal,.marquee-section,.hero-scroll-hint{display:none!important}
+  body{background:#fff;color:#111}
+  .reveal,.reveal-row,.hero-sub,.voice-block,.fin-line{opacity:1!important;transform:none!important}
+}
