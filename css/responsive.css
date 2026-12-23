@@ -8,7 +8,7 @@
   .site-nav{display:none}
 
   .hero{min-height:auto;padding-top:7rem}
-  .hero-inner{grid-template-columns:1fr;gap:2.5rem}
+  .hero-inner{grid-template-columns:minmax(0,1fr);gap:2.5rem} /* minmax(0,…): длинная строка заголовка не растягивает колонку шире экрана */
   .hero-figure{order:-1;max-width:420px}
   .hero-photo-wrap{aspect-ratio:1/1}
   .manifest-typing{min-height:calc(var(--t-hero) * 4.4)}
@@ -40,7 +40,7 @@
   .site-header{gap:.7rem}
   .site-header .btn{padding:.6rem .8rem;font-size:.6rem}
 
-  .manifest-typing{font-size:clamp(1.9rem,9.2vw,3rem);min-height:11.5rem}
+  .manifest-typing{font-size:min(7.6vw,3rem);min-height:calc(min(7.6vw,3rem) * 4.4)} /* было clamp(1.9rem,9.2vw,3rem): «НЕ КОНСАЛТИНГ.» не помещалось в 402px */
   .typed-accent{font-size:1.1em}
   .hero-sub p{font-size:.98rem}
   .hero-sub .btn{width:100%}
@@ -87,7 +87,7 @@
 
 /* ---------- очень узкие экраны ---------- */
 @media (max-width:400px){
-  .manifest-typing{font-size:2rem;min-height:9.5rem}
+  /* .manifest-typing: размер задан выше через vw, отдельное значение не нужно (было 2rem) */
   .fin-line{font-size:var(--t-h2)} /* было 1.7rem */
 }
 
