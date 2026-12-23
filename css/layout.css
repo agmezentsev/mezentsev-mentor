@@ -169,6 +169,7 @@
 
 /* карусель coverflow (Swiper): центральная карточка крупная и по центру,
    соседние — по бокам, уменьшены и сдвинуты в глубину */
+.section-when{overflow-x:clip} /* соседние карточки карусели не должны расширять страницу */
 .when-swiper{
   margin-top:clamp(2.2rem,4.5vw,3.4rem);
   padding-bottom:3.5rem;
