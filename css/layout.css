@@ -570,7 +570,10 @@
 
 /* ---------- КОНТАКТЫ (МОДАЛКА) ---------- */
 .modal-lead{color:var(--grey);margin-bottom:1.6rem;line-height:1.5}
-.contact-list{display:grid;gap:.9rem;margin-bottom:1.4rem}
+.contact-list{display:grid;grid-template-columns:minmax(0,1fr);gap:.9rem;margin-bottom:1.4rem}
+.contact-list .btn{padding-inline:1rem;overflow-wrap:anywhere;text-align:center}
+/* адрес почты: строчными и без разрядки — заглавными он не помещался в ширину телефона */
+.contact-list a[href^="mailto:"]{text-transform:none;letter-spacing:.02em}
 .form-legal{font-size:.76rem;color:var(--grey);line-height:1.5}
 
 /* ---------- CURSOR ---------- */
