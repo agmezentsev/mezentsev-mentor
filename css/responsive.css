@@ -88,7 +88,7 @@
 /* ---------- очень узкие экраны ---------- */
 @media (max-width:400px){
   .manifest-typing{font-size:2rem;min-height:9.5rem}
-  .fin-line{font-size:1.7rem}
+  .fin-line{font-size:var(--t-h2)} /* было 1.7rem */
 }
 
 /* ---------- крупный desktop ---------- */

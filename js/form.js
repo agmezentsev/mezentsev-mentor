@@ -60,6 +60,8 @@ MM.register('form', function (MM) {
       const link = MM.qs('#doc-link');
       if (frame) frame.src = url;
       if (link) link.href = url;
+      const docTitle = MM.qs('#doc-title');
+      if (docTitle && docBtn.dataset.docTitle) docTitle.textContent = docBtn.dataset.docTitle;
       open('modal-doc');
       return;
     }

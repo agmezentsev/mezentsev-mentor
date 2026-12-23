@@ -69,7 +69,7 @@
 .typed-accent{color:var(--yellow);font-size:1.14em;line-height:1}
 .manifest-typing .typed-cursor{color:var(--yellow);font-weight:400}
 
-.hero-sub{margin-top:clamp(1.8rem,3vw,2.8rem);max-width:46ch}
+.hero-sub{margin-top:clamp(1.8rem,3vw,2.8rem);max-width:62ch}
 .hero-sub p{color:var(--cream);opacity:.86}
 .hero-sub .btn{margin-top:1.9rem}
 
@@ -362,7 +362,7 @@
 
 /* ---------- 9 / ПРИЗНАНИЕ ---------- */
 .logos{
-  margin-top:clamp(2.5rem,5vw,3.5rem);
+  margin-top:0;
   display:flex;flex-wrap:wrap;align-items:center;
   gap:clamp(1.8rem,4.5vw,4.5rem);
   padding-bottom:clamp(2.5rem,5vw,3.5rem);
@@ -380,6 +380,8 @@
 .rec-meta{font-family:var(--display);font-size:.66rem;letter-spacing:.2em;text-transform:uppercase;color:var(--yellow)}
 .rec-text{margin-top:.8rem;max-width:56ch;color:var(--cream);opacity:.9}
 .rec-item .btn{margin-top:1.2rem}
+.rec-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2.5rem clamp(2rem,5vw,4rem);margin-top:1.4rem}
+@media (max-width:767px){.rec-grid{grid-template-columns:1fr}}
 .rec-placeholder{color:var(--grey);font-size:.9rem}
 
 /* ---------- 10 / ФОРМАТ ---------- */
@@ -449,22 +451,23 @@
   gap:clamp(2rem,5vw,5rem);align-items:start;
 }
 .story-figure{position:sticky;top:7rem}
-.story-photo-wrap{overflow:hidden;aspect-ratio:3/4;background:var(--coal-2)}
+.story-photo-wrap{overflow:hidden;aspect-ratio:2/3;background:var(--coal-2)}
 .story-photo-wrap img{
   width:100%;height:100%;object-fit:cover;object-position:center top;
   filter:grayscale(1) contrast(1.05);transform:scale(1.12);will-change:transform;
 }
-.story-copy p{max-width:58ch;color:var(--grey)}
+.story-copy p{color:var(--grey);line-height:1.5}
+.story-copy p + p:not(.story-sign){margin-top:.6rem}
 .story-sub{
-  margin:clamp(2rem,4vw,3rem) 0 1rem;
+  margin:clamp(1.1rem,1.8vw,1.5rem) 0 .45rem;
   font-family:var(--display);font-weight:700;
   font-size:clamp(1rem,1.8vw,1.35rem);
   letter-spacing:.02em;text-transform:uppercase;color:var(--cream);
 }
-.story-copy .h2{margin-bottom:1rem}
+.story-copy .h2{margin-bottom:.2rem}
 .story-copy b{color:var(--yellow);font-weight:400}
 .story-sign{
-  margin-top:2.4rem;
+  margin-top:1.4rem;
   font-family:var(--display);font-size:.74rem;letter-spacing:.24em;
   text-transform:uppercase;color:var(--yellow)!important;
 }
@@ -494,9 +497,10 @@
 .section-final{text-align:center;padding-block:clamp(6rem,13vw,13rem)}
 .final-manifest{display:grid;gap:.1em}
 .fin-line{
-  font-family:var(--display);font-weight:900;
-  font-size:clamp(1.9rem,6.4vw,5.4rem);line-height:1;
-  letter-spacing:-.035em;text-transform:uppercase;
+  /* было: font-weight:900; font-size:clamp(1.9rem,6.4vw,5.4rem); line-height:1; letter-spacing:-.035em */
+  font-family:var(--display);font-weight:700;
+  font-size:var(--t-h2);line-height:1.08;
+  letter-spacing:-.015em;text-transform:uppercase;
 }
 .fin-line:last-child{color:var(--yellow)}
 #final-cta{margin-top:clamp(2.5rem,5vw,3.5rem)}
